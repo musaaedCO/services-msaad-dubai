@@ -1,0 +1,37 @@
+{
+  "topic": "خدمات مساعد في دبي",
+  "slug": "services-msaad-dubai",
+  "topics": [
+    "insulation",
+    "maintenance-checklist",
+    "github-pages",
+    "static-site",
+    "arabic",
+    "riyadh",
+    "rtl",
+    "water-calculator",
+    "ac-maintenance",
+    "chimney-cleaning",
+    "dubai",
+    "hvac",
+    "kitchen-design",
+    "home-maintenance",
+    "home-services"
+  ],
+  "sections": [
+    "خدمات مساعد في دبي",
+    "المتغيرات المؤثرة في تكلفة خدمات الصيانة والإدارة",
+    "منهجية التنفيذ والمعايرة الميدانية",
+    "التحديات المحلية وأخطاء الصيانة الشائعة",
+    "الأسئلة الشائعة حول الخدمات المهنية",
+    "كيف يتم تحديد موعد الزيارة الفنية في دبي؟",
+    "هل تتوفر خدمات الصيانة للمنشآت التجارية والشركات؟",
+    "ما الفرق بين الصيانة الوقائية والطارئة؟"
+  ],
+  "referenceUrl": "https://musaaed.com/ae/dubai/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
